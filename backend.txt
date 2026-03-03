@@ -1,0 +1,11 @@
+terraform {
+
+backend "s3" {
+
+bucket = "vpc-terraform-pvt-bkt"
+key = "prod/terraform.tfstate"
+encrypt = true
+dynamodb_table = "terraform-vpc-table"
+region = "ap-south-1"
+}
+}

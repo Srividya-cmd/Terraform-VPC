@@ -1,0 +1,60 @@
+variable "region" {
+
+type = string
+default = ""
+
+}
+
+variable "vpc_cidr" {
+
+type = string
+default = ""
+}
+
+variable "public_subnet_1_cidr" {
+
+type = string
+default = ""
+}
+
+variable "public_subnet_2_cidr" {
+
+type = string
+default = ""
+}
+
+variable "az1" {
+
+type = string
+default = ""
+}
+
+variable "az2" {
+type = string
+default = ""
+}
+
+variable "instance_type" {
+type = string
+default = ""
+}
+
+variable "ami_id" {
+type = string
+default = ""
+}
+
+variable "key_name" {
+type = string
+default = ""
+}
+
+variable "user_data" {
+type = string
+default = ""
+}
+
+variable "user_data1" {
+type = string
+default = ""
+}
